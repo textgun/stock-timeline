@@ -17,13 +17,14 @@
     --on-unit:#0C1020;          /* 색 유닛·흰 배지 위의 글자 */
     --shade:rgba(255,255,255,.022);
 
-    /* 카테고리 — 색상환에 고르게 펼친 7색. 모두 --on-unit 글자와 대비 4.5 이상 */
+    /* 카테고리 — 색상환에 고르게 펼친 8색. 모두 --on-unit 글자와 대비 4.5 이상 */
     --c-conf:#2FD6F0;
     --c-partner:#A98BFF;
     --c-ir:#FF5D8F;
     --c-cap:#FF9A3D;
     --c-disc:#FFD23F;
     --c-macro:#4E8BFF;
+    --c-data:#C8F04F;            /* 옐로와 그린 사이 빈 색상. 나머지 7색과 색차 19.7 이상 */
     --c-market:#3EE08F;
 
     --urgent:#FFFFFF;
@@ -389,7 +390,8 @@ const CATS = {
   ir:      {label:'실적·IR',     color:'var(--c-ir)'},
   cap:     {label:'자본정책',    color:'var(--c-cap)'},
   disc:    {label:'공시·주총',    color:'var(--c-disc)'},
-  macro:   {label:'매크로·정책', color:'var(--c-macro)'},
+  macro:   {label:'중앙은행·정책', color:'var(--c-macro)'},
+  data:    {label:'경제지표',    color:'var(--c-data)'},
   market:  {label:'시장 일정',    color:'var(--c-market)'}
 };
 
@@ -7916,7 +7918,7 @@ const EVENTS = [
  },
  {
   "id": "us-gdp-2026-10-29",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 GDP 3분기 속보치",
   "org": "미국 경제분석국 BEA",
   "start": "2026-10-29",
@@ -7931,7 +7933,7 @@ const EVENTS = [
  },
  {
   "id": "us-pce-2026-10-29",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 PCE 물가·개인소득/소비 (9월)",
   "org": "미국 경제분석국 BEA",
   "start": "2026-10-29",
@@ -8112,7 +8114,7 @@ const EVENTS = [
  },
  {
   "id": "us-eci-2026-10-30",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용비용지수 ECI (3분기)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-10-30",
@@ -8373,7 +8375,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2026-11-03",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (9월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-11-04",
@@ -8593,7 +8595,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2026-11-06",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-11-06",
@@ -8867,7 +8869,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2026-11-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-11-10",
@@ -9281,7 +9283,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2026-11-13",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-11-13",
@@ -10127,7 +10129,7 @@ const EVENTS = [
  },
  {
   "id": "us-gdp-2026-11-25",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 GDP 3분기 2차 추정",
   "org": "미국 경제분석국 BEA",
   "start": "2026-11-25",
@@ -10142,7 +10144,7 @@ const EVENTS = [
  },
  {
   "id": "us-pce-2026-11-25",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 PCE 물가·개인소득/소비 (10월)",
   "org": "미국 경제분석국 BEA",
   "start": "2026-11-25",
@@ -10427,7 +10429,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2026-12-01",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-12-02",
@@ -10462,7 +10464,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2026-12-04",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-12-04",
@@ -10510,7 +10512,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2026-12-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-12-10",
@@ -10573,7 +10575,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2026-12-15",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2026-12-15",
@@ -10670,7 +10672,7 @@ const EVENTS = [
  },
  {
   "id": "us-gdp-2026-12-23",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 GDP 3분기 3차 추정",
   "org": "미국 경제분석국 BEA",
   "start": "2026-12-23",
@@ -10685,7 +10687,7 @@ const EVENTS = [
  },
  {
   "id": "us-pce-2026-12-23",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 PCE 물가·개인소득/소비 (11월)",
   "org": "미국 경제분석국 BEA",
   "start": "2026-12-23",
@@ -10735,7 +10737,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-01-05",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-01-06",
@@ -10750,7 +10752,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-01-08",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (12월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-01-08",
@@ -10783,7 +10785,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-01-13",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (12월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-01-13",
@@ -10798,7 +10800,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-01-14",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (12월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-01-14",
@@ -10891,7 +10893,7 @@ const EVENTS = [
  },
  {
   "id": "us-eci-2027-01-29",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용비용지수 ECI (4분기)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-01-29",
@@ -10906,7 +10908,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-02-02",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (12월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-02-03",
@@ -10952,7 +10954,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-02-05",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (1월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-02-05",
@@ -10984,7 +10986,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-02-11",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (1월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-02-11",
@@ -11014,7 +11016,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-02-12",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (1월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-02-12",
@@ -11062,7 +11064,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-03-05",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (2월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-03-05",
@@ -11077,7 +11079,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-03-09",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (1월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-03-10",
@@ -11092,7 +11094,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-03-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (2월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-03-10",
@@ -11122,7 +11124,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-03-12",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (2월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-03-12",
@@ -11230,7 +11232,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-03-30",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (2월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-03-30",
@@ -11275,7 +11277,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-04-02",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (3월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-04-02",
@@ -11321,7 +11323,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-04-13",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (3월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-04-13",
@@ -11336,7 +11338,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-04-14",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (3월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-04-14",
@@ -11414,7 +11416,7 @@ const EVENTS = [
  },
  {
   "id": "us-eci-2027-04-30",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용비용지수 ECI (1분기)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-04-30",
@@ -11429,7 +11431,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-05-04",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (3월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-05-04",
@@ -11444,7 +11446,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-05-07",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (4월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-05-07",
@@ -11476,7 +11478,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-05-12",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (4월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-05-12",
@@ -11505,7 +11507,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-05-13",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (4월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-05-13",
@@ -11583,7 +11585,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-06-02",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (4월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-06-02",
@@ -11598,7 +11600,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-06-04",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (5월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-06-04",
@@ -11663,7 +11665,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-06-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (5월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-06-10",
@@ -11709,7 +11711,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-06-11",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (5월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-06-11",
@@ -11769,7 +11771,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-06-29",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (5월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-06-29",
@@ -11784,7 +11786,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-07-02",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (6월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-07-02",
@@ -11814,7 +11816,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-07-14",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (6월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-07-14",
@@ -11829,7 +11831,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-07-15",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (6월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-07-15",
@@ -11923,7 +11925,7 @@ const EVENTS = [
  },
  {
   "id": "us-eci-2027-07-30",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용비용지수 ECI (2분기)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-07-30",
@@ -11938,7 +11940,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-08-03",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (6월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-08-03",
@@ -11953,7 +11955,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-08-06",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (7월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-08-06",
@@ -11968,7 +11970,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-08-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (7월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-08-10",
@@ -11983,7 +11985,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-08-11",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (7월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-08-11",
@@ -12077,7 +12079,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-08-31",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (7월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-08-31",
@@ -12109,7 +12111,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-09-03",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (8월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-09-03",
@@ -12155,7 +12157,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-09-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (8월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-09-10",
@@ -12185,7 +12187,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-09-14",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (8월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-09-14",
@@ -12262,7 +12264,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-10-05",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (8월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-10-05",
@@ -12277,7 +12279,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-10-08",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (9월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-10-08",
@@ -12292,7 +12294,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-10-14",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (9월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-10-14",
@@ -12322,7 +12324,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-10-15",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (9월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-10-15",
@@ -12401,7 +12403,7 @@ const EVENTS = [
  },
  {
   "id": "us-eci-2027-10-29",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용비용지수 ECI (3분기)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-10-29",
@@ -12416,7 +12418,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-11-02",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (9월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-11-02",
@@ -12446,7 +12448,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-11-05",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-11-05",
@@ -12461,7 +12463,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-11-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-11-10",
@@ -12508,7 +12510,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-11-12",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-11-12",
@@ -12571,7 +12573,7 @@ const EVENTS = [
  },
  {
   "id": "us-jolts-2027-12-01",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 구인·이직 JOLTS (10월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-12-02",
@@ -12586,7 +12588,7 @@ const EVENTS = [
  },
  {
   "id": "us-nfp-2027-12-03",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 고용보고서 · 비농업고용/실업률 (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-12-03",
@@ -12632,7 +12634,7 @@ const EVENTS = [
  },
  {
   "id": "us-cpi-2027-12-10",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 소비자물가 CPI (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-12-10",
@@ -12662,7 +12664,7 @@ const EVENTS = [
  },
  {
   "id": "us-ppi-2027-12-15",
-  "cat": "macro",
+  "cat": "data",
   "title": "미국 생산자물가 PPI (11월)",
   "org": "미국 노동통계국 BLS",
   "start": "2027-12-15",
@@ -12999,8 +13001,10 @@ const labelW = ev => textW(ev.title)*1.06 + (ev.watch?13:0)
                    + (ev.estimated||ev.verified===false?30:0) + 34;
 const MAXROWS = 8;          // 레인 하나가 이보다 깊어지면 화면이 읽히지 않는다
 const LBLGAP = 7;           // 막대와 바깥 라벨 사이 (.ev .lbl 의 margin-left)
-/* 잘린 라벨에 최소한 남아야 하는 폭 — D-day·별·딱지에 제목 두 글자와 말줄임 */
-const minLabelW = ev => labelW(ev) - textW(ev.title)*1.06 + 30;
+/* 잘린 라벨에 최소한 남아야 하는 폭 — D-day·별·딱지에 제목 다섯 글자쯤과 말줄임.
+   두 글자로 잡았더니 「미국 …」처럼 같은 레인 어디에나 붙는 말만 남아 아무것도 알려 주지 못했다.
+   이보다 짧아질 바엔 라벨을 빼고, 빼는 건 늦게 시작한 일정부터다. */
+const minLabelW = ev => labelW(ev) - textW(ev.title)*1.06 + 60;
 
 /* 왼쪽부터 그리디로 줄을 배정한다.
 
