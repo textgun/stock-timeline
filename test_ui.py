@@ -162,17 +162,29 @@ with sync_playwright() as pw:
             r = p.evaluate("""([ppd,hide])=>{
                 state.ppd=ppd; state.hidePast=hide; state.group='cat'; setRange(); render();
                 const out=[];
+                const cv=document.querySelector('#canvas').getBoundingClientRect();
                 document.querySelectorAll('.lanerow').forEach(row=>{
                   const evs=[...row.querySelectorAll('.ev')];
                   const rs=evs.map(e=>e.getBoundingClientRect());
+                  // 연쇄 연결선도 라벨을 가로지르면 취소선처럼 보인다 (MSCI 발표→적용, 2026-11-29)
+                  const lines=[...row.querySelectorAll('.chainline')].map(c=>c.getBoundingClientRect());
                   evs.forEach((e,i)=>{
                     const l=e.querySelector(':scope > .lbl');
-                    if(!l || e.classList.contains('inside')) return;
+                    if(!l) return;
                     const lr=l.getBoundingClientRect();
+                    // 막대 안 라벨이 축 왼쪽 밖(오늘 이전)에 그려지면 안 보인다 — 진행 중 구간
+                    if(e.classList.contains('inside')){
+                      if(lr.left < cv.left-0.5) out.push('안 보이는 막대 안 라벨: '+e.title.slice(0,40));
+                      return;
+                    }
                     rs.forEach((o,j)=>{
                       if(j!==i && o.left<lr.right-0.5 && o.right>lr.left+0.5
                                && o.top<lr.bottom-1 && o.bottom>lr.top+1)
                         out.push(e.title.slice(0,40)+' ← '+evs[j].title.slice(0,40));
+                    });
+                    lines.forEach(o=>{
+                      if(o.left<lr.right-0.5 && o.right>lr.left+0.5 && o.top<lr.bottom && o.bottom>lr.top)
+                        out.push('연결선이 라벨을 지난다: '+e.title.slice(0,40));
                     });
                   });
                 });
