@@ -158,6 +158,8 @@
   .ev .fill{position:absolute;inset:0;border-radius:3.5px}
   .ev .lbl{position:absolute;left:100%;top:50%;transform:translateY(-50%);margin-left:7px;
     color:var(--ink);font-weight:500;display:flex;align-items:center;gap:5px;pointer-events:none}
+  .ev .lbl > *{flex:0 0 auto}
+  .ev .lbl .tt{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}   /* 뒤 막대 앞에서 잘릴 때 제목만 줄인다 */
   .ev.inside .lbl{left:0;margin-left:8px;color:var(--on-unit);font-weight:600}
   .ev.inside .star,.ev.inside .flag{color:inherit;border-color:currentColor}
   .ev .dd{font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;
@@ -11952,6 +11954,9 @@ const textW = t => {let w=0; for(const c of t) w += WIDE.test(c)?11.5:6.4; retur
 const labelW = ev => textW(ev.title)*1.06 + (ev.watch?13:0)
                    + (ev.estimated||ev.verified===false?30:0) + 34;
 const MAXROWS = 8;          // 레인 하나가 이보다 깊어지면 화면이 읽히지 않는다
+const LBLGAP = 7;           // 막대와 바깥 라벨 사이 (.ev .lbl 의 margin-left)
+/* 잘린 라벨에 최소한 남아야 하는 폭 — D-day·별·딱지에 제목 두 글자와 말줄임 */
+const minLabelW = ev => labelW(ev) - textW(ev.title)*1.06 + 30;
 
 /* 왼쪽부터 그리디로 줄을 배정한다.
 
@@ -11963,21 +11968,42 @@ const MAXROWS = 8;          // 레인 하나가 이보다 깊어지면 화면이
    막대끼리 겹쳐야만 놓을 수 있었으면 overlapped 를 세워 돌려준다.
    그때는 호출한 쪽이 더 넓게 묶어서 다시 부른다. */
 function assign(items){
-  const ends=[], bars=[];              // 라벨 포함 오른쪽 끝 / 막대만의 오른쪽 끝
+  const ends=[], bars=[], owner=[];    // 라벨 포함 오른쪽 끝 / 막대만의 오른쪽 끝 / 그 끝을 만든 바깥 라벨
   let overlapped = 0;
   items.forEach(p=>{
+    p.lblMax = 0;                      // 다시 묶어 부를 때 지난 배치의 자른 폭이 남지 않게
     const need = p.group ? 0 : labelW(p.ev);
     const inside = !p.group && p.w > need+8;
     let r = ends.findIndex(e => e <= p.left-6);
-    if(r===-1 && ends.length < MAXROWS){ r=ends.length; ends.push(0); bars.push(0); }
+    if(r===-1 && ends.length < MAXROWS){ r=ends.length; ends.push(0); bars.push(0); owner.push(null); }
     if(r!==-1){
       p.row=r; p.lab = p.group ? 'none' : (inside?'inside':'out');
       bars[r]=p.left+p.w;
       ends[r]=p.left+p.w+(p.lab==='out'?need:0);
+      owner[r] = p.lab==='out' ? p : null;
       return;
     }
-    r = bars.findIndex(e => e <= p.left-4);        // 라벨은 포기하고 막대만
+    /* 라벨은 포기하고 막대만 놓는다. 그 자리가 앞 일정의 라벨 위면 그 라벨을 막대 앞에서 자르고,
+       너무 짧아지면 뺀다. 그냥 얹으면 라벨이 읽히지 않고, 막대를 라벨 밑에 깔면 일정이 조용히 사라진다.
+       줄 고르는 순서: 라벨과 안 겹치는 줄 > 잘라도 읽히는 줄 > 라벨을 빼야 하는 줄.
+       같은 순서면 덜 급한(늦게 시작한) 일정의 라벨을 건드린다 — 이번 주 라벨을 지킨다. */
+    const room = i => ends[i] <= p.left-4 ? Infinity
+      : p.left-6 - (owner[i] ? owner[i].left+owner[i].w+LBLGAP : ends[i]);
+    const rank = i => { const rm=room(i), o=owner[i];
+      return [rm===Infinity ? 2 : (rm >= (o?minLabelW(o.ev):0) ? 1 : 0), o ? o.left : Infinity]; };
+    r = -1;
+    let best;
+    bars.forEach((e,i)=>{
+      if(e > p.left-4) return;
+      const k=rank(i);
+      if(r===-1 || k[0]>best[0] || (k[0]===best[0] && k[1]>best[1])){ r=i; best=k; }
+    });
     if(r===-1){ r = bars.indexOf(Math.min(...bars)); overlapped++; }
+    else if(ends[r] > p.left-4 && owner[r]){
+      const o=owner[r], keep=room(r);
+      if(keep >= minLabelW(o.ev)) o.lblMax=keep; else o.lab='none';
+      ends[r]=bars[r]; owner[r]=null;
+    }
     p.row=r; p.lab='none';
     bars[r]=Math.max(bars[r], p.left+p.w);
     ends[r]=Math.max(ends[r], p.left+p.w);
@@ -12115,7 +12141,7 @@ function buildRows(L){
       }
     });
 
-    items.forEach(({ev,left,w,row,lab,group})=>{
+    items.forEach(({ev,left,w,row,lab,group,lblMax})=>{
       const col=CATS[ev.cat].color;
       if(group){                                          // 밀집 구간 묶음
         const c=document.createElement('button');
@@ -12145,10 +12171,10 @@ function buildRows(L){
       b.style.setProperty('--col',col);
       b.innerHTML = `<span class="fill" style="background:${col}"></span>`
         + (lab==='none' ? '' :
-           `<span class="lbl">`
+           `<span class="lbl"${lblMax?` style="max-width:${Math.floor(lblMax)}px"`:''}>`
            + (dd>=0 && dd<=21 ? `<span class="dd">D-${dd}</span>` : '')
            + (ev.watch?'<span class="star">★</span>':'')
-           + `<span>${ev.title}</span>`
+           + `<span class="tt">${ev.title}</span>`
            + flagOf(ev)
            + `</span>`);
       b.title = `${ev.org} · ${ev.title} · ${fmt(s)}${(ev.end&&ev.end!==ev.start)?' ~ '+fmt(e):''}`;

@@ -151,6 +151,39 @@ with sync_playwright() as pw:
     print("겹침 없음 · 레인 8줄 이하 유지")
     b.close()
 
+# 8-2. 라벨 위에 다른 막대가 얹히지 않는지 — 실제로 그려진 좌표로 본다
+#      라벨을 포기한 막대가 앞 일정의 라벨을 덮던 문제 (2026-11-29)
+with sync_playwright() as pw:
+    b = pw.chromium.launch(); p = b.new_page(viewport={"width":1400,"height":900})
+    p.goto(url); p.wait_for_timeout(1200)      # 웹폰트가 붙은 뒤에 잰다
+    bad = []
+    for ppd in (0.9, 2.6, 6, 14, 30, 46):
+        for hide in (True, False):
+            r = p.evaluate("""([ppd,hide])=>{
+                state.ppd=ppd; state.hidePast=hide; state.group='cat'; setRange(); render();
+                const out=[];
+                document.querySelectorAll('.lanerow').forEach(row=>{
+                  const evs=[...row.querySelectorAll('.ev')];
+                  const rs=evs.map(e=>e.getBoundingClientRect());
+                  evs.forEach((e,i)=>{
+                    const l=e.querySelector(':scope > .lbl');
+                    if(!l || e.classList.contains('inside')) return;
+                    const lr=l.getBoundingClientRect();
+                    rs.forEach((o,j)=>{
+                      if(j!==i && o.left<lr.right-0.5 && o.right>lr.left+0.5
+                               && o.top<lr.bottom-1 && o.bottom>lr.top+1)
+                        out.push(e.title.slice(0,40)+' ← '+evs[j].title.slice(0,40));
+                    });
+                  });
+                });
+                return out;}""", [ppd, hide])
+            bad += [f"ppd={ppd} hidePast={hide}: {x}" for x in r]
+    print(f"\n라벨 가림 — 6개 확대 수준 × 2가지 필터 검사")
+    if bad:
+        print(f"실패 {len(bad)}건"); [print("  ✗", x) for x in bad[:6]]; raise SystemExit(1)
+    print("막대가 라벨을 덮는 곳 없음")
+    b.close()
+
 # 9. 손질 — 숨긴 일정이 화면에서 빠지고, 고친 흔적이 상세에 나오는지
 with sync_playwright() as pw:
     b = pw.chromium.launch(); p = b.new_page()
