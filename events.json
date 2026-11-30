@@ -200,26 +200,6 @@
   "static": true
  },
  {
-  "id": "d20260601801143-개최",
-  "cat": "ir",
-  "title": "에이피알 기업설명회(IR) 개최",
-  "org": "에이피알",
-  "tickers": [
-   "278470"
-  ],
-  "start": "2026-06-08",
-  "end": "2026-06-08",
-  "place": "미국, 대한민국",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-01 · 접수번호 20260601801143.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260601801143",
-  "rcept": "20260601801143",
-  "chain": "d20260601801143",
-  "chainStep": "개최"
- },
- {
   "id": "d20260609900503",
   "cat": "cap",
   "title": "펄어비스 주식 소각 공시",
@@ -9971,6 +9951,24 @@
   "rcept": "20261127800994"
  },
  {
+  "id": "d20261130800435",
+  "cat": "partner",
+  "title": "LIG디펜스앤에어로스페이스 공급계약 체결 공시",
+  "org": "LIG디펜스앤에어로스페이스",
+  "tickers": [
+   "079550"
+  ],
+  "start": "2026-11-30",
+  "end": "2026-11-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "[기재정정]단일판매ㆍ공급계약체결 · 접수번호 20261130800435.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800435",
+  "rcept": "20261130800435"
+ },
+ {
   "id": "d20261028800046-기준일",
   "cat": "cap",
   "title": "SK스퀘어 현금배당 배당 기준일",
@@ -10029,6 +10027,24 @@
   "rcept": "20261028800045",
   "chain": "d20261028800045",
   "chainStep": "기준일"
+ },
+ {
+  "id": "d20261130901213",
+  "cat": "partner",
+  "title": "리노공업 신규 시설투자 공시",
+  "org": "리노공업",
+  "tickers": [
+   "058470"
+  ],
+  "start": "2026-11-30",
+  "end": "2026-11-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "[기재정정]신규시설투자등 · 접수번호 20261130901213.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213",
+  "rcept": "20261130901213"
  },
  {
   "id": "us-jolts-2026-12-01",
@@ -12476,5 +12492,35 @@
   "watch": false,
   "note": "분기 종료 후 45일 이내. 2028년 휴장일 표가 아직 없어 대체공휴일로 하루 더 밀릴 수 있다.",
   "src": "https://dart.fss.or.kr/"
+ },
+ {
+  "id": "exp-kr-2028-06",
+  "cat": "market",
+  "title": "선물·옵션 동시만기",
+  "org": "한국거래소",
+  "tickers": [],
+  "start": "2028-06-08",
+  "end": "2028-06-08",
+  "place": "KRX",
+  "verified": true,
+  "estimated": true,
+  "watch": false,
+  "note": "코스피200 선물·옵션 최종거래일은 매월 두 번째 목요일이다. 2028년 KRX 휴장일 표가 아직 없어 휴장일과 겹치면 하루 당겨질 수 있다. 「네 마녀의 날」. 지수·개별주식 선물과 옵션 네 종류가 한꺼번에 만기를 맞아 프로그램 매매 청산으로 장 막판 변동성이 커진다.",
+  "src": "https://www.krx.co.kr/"
+ },
+ {
+  "id": "exp-jp-2028-06",
+  "cat": "market",
+  "title": "일본 메이저 SQ",
+  "org": "오사카거래소",
+  "tickers": [],
+  "start": "2028-06-09",
+  "end": "2028-06-09",
+  "place": "일본",
+  "verified": true,
+  "estimated": true,
+  "watch": false,
+  "note": "닛케이225 선물·옵션 SQ 산출일. 3·6·9·12월 두 번째 금요일이다. 일본 휴장일 표가 이 프로젝트에 없어 공휴일과 겹치면 조정될 수 있으므로 예상으로 표시한다.",
+  "src": "https://www.jpx.co.jp/"
  }
 ]
