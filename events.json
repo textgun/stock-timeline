@@ -10047,6 +10047,24 @@
   "rcept": "20261130901213"
  },
  {
+  "id": "d20261201900680",
+  "cat": "partner",
+  "title": "파두 공급계약 체결 공시",
+  "org": "파두",
+  "tickers": [
+   "440110"
+  ],
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "[기재정정]단일판매ㆍ공급계약체결 · 접수번호 20261201900680. 같은 일정의 정정·중복 공시 1건은 접었다.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900680",
+  "rcept": "20261201900680"
+ },
+ {
   "id": "us-jolts-2026-12-01",
   "cat": "data",
   "title": "미국 구인·이직 JOLTS (10월)",
