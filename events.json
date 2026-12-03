@@ -338,26 +338,6 @@
   "chainStep": "개최"
  },
  {
-  "id": "d20260605800347-개최",
-  "cat": "ir",
-  "title": "KB금융 기업설명회(IR) 개최",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-06-16",
-  "end": "2026-06-16",
-  "place": "서울 그랜드 하얏트 호텔",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-05 · 접수번호 20260605800347.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260605800347",
-  "rcept": "20260605800347",
-  "chain": "d20260605800347",
-  "chainStep": "개최"
- },
- {
   "id": "fomc-2026-06",
   "cat": "macro",
   "title": "FOMC 정례회의·점도표",
@@ -10080,6 +10060,24 @@
   "static": true
  },
  {
+  "id": "d20261203800487",
+  "cat": "partner",
+  "title": "HD현대 공급계약 체결 공시",
+  "org": "HD현대",
+  "tickers": [
+   "267250"
+  ],
+  "start": "2026-12-03",
+  "end": "2026-12-03",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결(자회사의 주요경영사항) · 접수번호 20261203800487.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800487",
+  "rcept": "20261203800487"
+ },
+ {
   "id": "d20261027800433-지급일",
   "cat": "cap",
   "title": "HD현대 현금배당 배당금 지급",
@@ -10098,6 +10096,24 @@
   "rcept": "20261027800433",
   "chain": "d20261027800433",
   "chainStep": "지급일"
+ },
+ {
+  "id": "d20261203800226",
+  "cat": "partner",
+  "title": "산일전기 공급계약 체결 공시",
+  "org": "산일전기",
+  "tickers": [
+   "062040"
+  ],
+  "start": "2026-12-03",
+  "end": "2026-12-03",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261203800226.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800226",
+  "rcept": "20261203800226"
  },
  {
   "id": "us-nfp-2026-12-04",
