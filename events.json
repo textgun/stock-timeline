@@ -200,39 +200,6 @@
   "static": true
  },
  {
-  "id": "d20260611800255",
-  "cat": "partner",
-  "title": "포스코인터내셔널 공급계약 체결 공시",
-  "org": "포스코인터내셔널",
-  "tickers": [
-   "047050"
-  ],
-  "start": "2026-06-11",
-  "end": "2026-06-11",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "단일판매ㆍ공급계약체결 · 접수번호 20260611800255.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260611800255",
-  "rcept": "20260611800255"
- },
- {
-  "id": "exp-kr-2026-06",
-  "cat": "market",
-  "title": "선물·옵션 동시만기",
-  "org": "한국거래소",
-  "tickers": [],
-  "start": "2026-06-11",
-  "end": "2026-06-11",
-  "place": "KRX",
-  "verified": true,
-  "estimated": false,
-  "watch": false,
-  "note": "코스피200 선물·옵션 최종거래일은 매월 두 번째 목요일이다. 「네 마녀의 날」. 지수·개별주식 선물과 옵션 네 종류가 한꺼번에 만기를 맞아 프로그램 매매 청산으로 장 막판 변동성이 커진다.",
-  "src": "https://www.krx.co.kr/"
- },
- {
   "id": "exp-jp-2026-06",
   "cat": "market",
   "title": "일본 메이저 SQ",
@@ -10100,6 +10067,24 @@
   "rcept": "20261208900516"
  },
  {
+  "id": "d20261209800008",
+  "cat": "partner",
+  "title": "삼성전자 타법인 지분 취득 공시",
+  "org": "삼성전자",
+  "tickers": [
+   "005930"
+  ],
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "타법인주식및출자증권취득결정 · 접수번호 20261209800008. 같은 일정의 정정·중복 공시 1건은 접었다.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+  "rcept": "20261209800008"
+ },
+ {
   "id": "us-cpi-2026-12-10",
   "cat": "data",
   "title": "미국 소비자물가 CPI (11월)",
@@ -10303,6 +10288,46 @@
   "note": "12/31이 연말 휴장이라 12/30이 마지막 거래일이다. KRX 휴장일 표에서 확인.",
   "src": "https://open.krx.co.kr/",
   "static": true
+ },
+ {
+  "id": "d20261209800674-기준일",
+  "cat": "disc",
+  "title": "HD현대 주주명부 기준일 기준일",
+  "org": "HD현대",
+  "tickers": [
+   "267250"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-09 · 접수번호 20261209800674.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800674",
+  "rcept": "20261209800674",
+  "chain": "d20261209800674",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261209800372-기준일",
+  "cat": "disc",
+  "title": "KB금융 주주명부 기준일 기준일",
+  "org": "KB금융",
+  "tickers": [
+   "105560"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-09 · 접수번호 20261209800372.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800372",
+  "rcept": "20261209800372",
+  "chain": "d20261209800372",
+  "chainStep": "기준일"
  },
  {
   "id": "d20261124900639-기준일",
