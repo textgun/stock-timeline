@@ -200,39 +200,6 @@
   "static": true
  },
  {
-  "id": "exp-jp-2026-06",
-  "cat": "market",
-  "title": "일본 메이저 SQ",
-  "org": "오사카거래소",
-  "tickers": [],
-  "start": "2026-06-12",
-  "end": "2026-06-12",
-  "place": "일본",
-  "verified": true,
-  "estimated": true,
-  "watch": false,
-  "note": "닛케이225 선물·옵션 SQ 산출일. 3·6·9·12월 두 번째 금요일이다. 일본 휴장일 표가 이 프로젝트에 없어 공휴일과 겹치면 조정될 수 있으므로 예상으로 표시한다.",
-  "src": "https://www.jpx.co.jp/"
- },
- {
-  "id": "d20260612900737",
-  "cat": "partner",
-  "title": "파두 공급계약 체결 공시",
-  "org": "파두",
-  "tickers": [
-   "440110"
-  ],
-  "start": "2026-06-12",
-  "end": "2026-06-12",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "[기재정정]단일판매ㆍ공급계약체결 · 접수번호 20260612900737.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612900737",
-  "rcept": "20260612900737"
- },
- {
   "id": "boj-2026-06",
   "cat": "macro",
   "title": "일본은행 금정위",
@@ -299,26 +266,6 @@
   "note": "[기재정정]타법인주식및출자증권취득결정 · 접수번호 20260616800637. 같은 일정의 정정·중복 공시 1건은 접었다.",
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260616800637",
   "rcept": "20260616800637"
- },
- {
-  "id": "d20260612800535-개최",
-  "cat": "ir",
-  "title": "하나금융지주 기업설명회(IR) 개최",
-  "org": "하나금융지주",
-  "tickers": [
-   "086790"
-  ],
-  "start": "2026-06-17",
-  "end": "2026-06-17",
-  "place": "서울 그랜드 하얏트 호텔",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-12 · 접수번호 20260612800535.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612800535",
-  "rcept": "20260612800535",
-  "chain": "d20260612800535",
-  "chainStep": "개최"
  },
  {
   "id": "d20260618800628-기준일",
@@ -10085,6 +10032,42 @@
   "rcept": "20261209800008"
  },
  {
+  "id": "d20261210801005",
+  "cat": "cap",
+  "title": "SK스퀘어 자기주식 처분 공시",
+  "org": "SK스퀘어",
+  "tickers": [
+   "402340"
+  ],
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항) · 접수번호 20261210801005.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210801005",
+  "rcept": "20261210801005"
+ },
+ {
+  "id": "d20261210000762",
+  "cat": "cap",
+  "title": "SK하이닉스 자기주식 처분 공시",
+  "org": "SK하이닉스",
+  "tickers": [
+   "000660"
+  ],
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주요사항보고서(자기주식처분결정) · 접수번호 20261210000762.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+  "rcept": "20261210000762"
+ },
+ {
   "id": "us-cpi-2026-12-10",
   "cat": "data",
   "title": "미국 소비자물가 CPI (11월)",
@@ -10367,6 +10350,26 @@
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900506",
   "rcept": "20261207900506",
   "chain": "d20261207900506",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261210900640-기준일",
+  "cat": "disc",
+  "title": "펄어비스 주주명부 기준일 기준일",
+  "org": "펄어비스",
+  "tickers": [
+   "263750"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-10 · 접수번호 20261210900640.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900640",
+  "rcept": "20261210900640",
+  "chain": "d20261210900640",
   "chainStep": "기준일"
  },
  {
