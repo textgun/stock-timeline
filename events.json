@@ -232,173 +232,6 @@
   "static": true
  },
  {
-  "id": "d20260618800628-기준일",
-  "cat": "cap",
-  "title": "KB금융 배당 기준일 설정 기준일",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-06-18",
-  "end": "2026-06-18",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-06-18 · 접수번호 20260618800628.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618800628",
-  "rcept": "20260618800628",
-  "chain": "d20260618800628",
-  "chainStep": "기준일"
- },
- {
-  "id": "exp-us-2026-06",
-  "cat": "market",
-  "title": "미국 쿼드러플 위칭",
-  "org": "NYSE / CME",
-  "tickers": [],
-  "start": "2026-06-18",
-  "end": "2026-06-18",
-  "place": "미국",
-  "verified": true,
-  "estimated": false,
-  "watch": false,
-  "note": "미국 지수·개별주식 선물과 옵션이 동시에 만기를 맞는 날. 3·6·9·12월 세 번째 금요일이다. 2026-06-19이 NYSE 휴장일이라 직전 거래일로 당겨졌다. S&P500 등 주요 지수 정기변경도 이 날 효력이 발생하는 경우가 많다.",
-  "src": "https://www.nyse.com/markets/hours-calendars"
- },
- {
-  "id": "d20260618800905",
-  "cat": "conf",
-  "title": "셀트리온 투자판단 주요경영사항 공시",
-  "org": "셀트리온",
-  "tickers": [
-   "068270"
-  ],
-  "start": "2026-06-18",
-  "end": "2026-06-18",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "투자판단관련주요경영사항              (개발 전략 변경에 따른 CTP13 SC(램시마 피하주사 제형) 유럽 임상 3상 시험 계획 Part 1 승인 만료 (궤양성 대장염 소아 환자)) · 접수번호 20260618800905. 같은 일정의 정정·중복 공시 1건은 접었다.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618800905",
-  "rcept": "20260618800905"
- },
- {
-  "id": "d20260618900776",
-  "cat": "partner",
-  "title": "파두 공급계약 체결 공시",
-  "org": "파두",
-  "tickers": [
-   "440110"
-  ],
-  "start": "2026-06-18",
-  "end": "2026-06-18",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "[기재정정]단일판매ㆍ공급계약체결 · 접수번호 20260618900776.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618900776",
-  "rcept": "20260618900776"
- },
- {
-  "id": "d20260619000667",
-  "cat": "disc",
-  "title": "KB금융 사업보고서 제출 공시",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-06-19",
-  "end": "2026-06-19",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "[기재정정]사업보고서 (2025.12) · 접수번호 20260619000667.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260619000667",
-  "rcept": "20260619000667"
- },
- {
-  "id": "d20260618800553-개최",
-  "cat": "ir",
-  "title": "KB금융 기업설명회(IR) 개최",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-06-22",
-  "end": "2026-06-22",
-  "place": "런던",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-18 · 접수번호 20260618800553.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618800553",
-  "rcept": "20260618800553",
-  "chain": "d20260618800553",
-  "chainStep": "개최"
- },
- {
-  "id": "d20260622800670",
-  "cat": "partner",
-  "title": "산일전기 공급계약 체결 공시",
-  "org": "산일전기",
-  "tickers": [
-   "062040"
-  ],
-  "start": "2026-06-22",
-  "end": "2026-06-22",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "단일판매ㆍ공급계약체결 · 접수번호 20260622800670.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260622800670",
-  "rcept": "20260622800670"
- },
- {
-  "id": "d20260622800268-개최",
-  "cat": "ir",
-  "title": "LG 기업설명회(IR) 개최",
-  "org": "LG",
-  "tickers": [
-   "003550"
-  ],
-  "start": "2026-06-23",
-  "end": "2026-06-23",
-  "place": "서울 여의도",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-22 · 접수번호 20260622800268.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260622800268",
-  "rcept": "20260622800268",
-  "chain": "d20260622800268",
-  "chainStep": "개최"
- },
- {
-  "id": "d20260619800652-개최",
-  "cat": "ir",
-  "title": "하나금융지주 기업설명회(IR) 개최",
-  "org": "하나금융지주",
-  "tickers": [
-   "086790"
-  ],
-  "start": "2026-06-23",
-  "end": "2026-06-23",
-  "place": "콘래드 서울",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-06-19 · 접수번호 20260619800652.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260619800652",
-  "rcept": "20260619800652",
-  "chain": "d20260619800652",
-  "chainStep": "개최"
- },
- {
   "id": "d20260624000511",
   "cat": "cap",
   "title": "SK하이닉스 증권신고서(지분증권) 공시",
@@ -729,26 +562,6 @@
   "note": "투자판단관련주요경영사항 · 접수번호 20260702800227.",
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702800227",
   "rcept": "20260702800227"
- },
- {
-  "id": "d20260618800642-기준일",
-  "cat": "cap",
-  "title": "KB금융 현금배당 배당 기준일",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-07-02",
-  "end": "2026-07-02",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "현금ㆍ현물배당결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-06-18 · 접수번호 20260618800642.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618800642",
-  "rcept": "20260618800642",
-  "chain": "d20260618800642",
-  "chainStep": "기준일"
  },
  {
   "id": "d20260703800022",
@@ -1396,26 +1209,6 @@
   "note": "연결재무제표기준영업(잠정)실적(공정공시) · 접수번호 20260720900116.",
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260720900116",
   "rcept": "20260720900116"
- },
- {
-  "id": "d20260618800642-지급일",
-  "cat": "cap",
-  "title": "KB금융 현금배당 배당금 지급",
-  "org": "KB금융",
-  "tickers": [
-   "105560"
-  ],
-  "start": "2026-07-22",
-  "end": "2026-07-22",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "현금ㆍ현물배당결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-06-18 · 접수번호 20260618800642.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260618800642",
-  "rcept": "20260618800642",
-  "chain": "d20260618800642",
-  "chainStep": "지급일"
  },
  {
   "id": "d20260722800836",
@@ -10184,6 +9977,62 @@
   "chainStep": "기준일"
  },
  {
+  "id": "d20261216801575",
+  "cat": "cap",
+  "title": "KB금융 주식 소각 공시",
+  "org": "KB금융",
+  "tickers": [
+   "105560"
+  ],
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "[기재정정]주식소각결정 · 접수번호 20261216801575.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801575",
+  "rcept": "20261216801575"
+ },
+ {
+  "id": "d20261216800071",
+  "cat": "partner",
+  "title": "LIG디펜스앤에어로스페이스 공급계약 체결 공시",
+  "org": "LIG디펜스앤에어로스페이스",
+  "tickers": [
+   "079550"
+  ],
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261216800071.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800071",
+  "rcept": "20261216800071"
+ },
+ {
+  "id": "d20261216800515-기준일",
+  "cat": "cap",
+  "title": "산일전기 배당 기준일 설정 기준일",
+  "org": "산일전기",
+  "tickers": [
+   "062040"
+  ],
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216800515.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800515",
+  "rcept": "20261216800515",
+  "chain": "d20261216800515",
+  "chainStep": "기준일"
+ },
+ {
   "id": "ecb-2026-12",
   "cat": "macro",
   "title": "ECB 통화정책회의",
@@ -10198,6 +10047,24 @@
   "note": "유로존 기준금리 결정. 둘째 날 결정 발표 뒤 총재 기자회견이 이어진다. 한국시간으로는 밤이다. 미국과 함께 글로벌 금리 방향을 만드는 축이라 환율과 수출주에 영향이 온다.",
   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
   "static": true
+ },
+ {
+  "id": "d20261217800076",
+  "cat": "partner",
+  "title": "LIG디펜스앤에어로스페이스 공급계약 체결 공시",
+  "org": "LIG디펜스앤에어로스페이스",
+  "tickers": [
+   "079550"
+  ],
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261217800076.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076",
+  "rcept": "20261217800076"
  },
  {
   "id": "d20261029800802-지급일",
@@ -10264,6 +10131,24 @@
   "watch": false,
   "note": "미국 지수·개별주식 선물과 옵션이 동시에 만기를 맞는 날. 3·6·9·12월 세 번째 금요일이다. S&P500 등 주요 지수 정기변경도 이 날 효력이 발생하는 경우가 많다.",
   "src": "https://www.nyse.com/markets/hours-calendars"
+ },
+ {
+  "id": "d20261218800369",
+  "cat": "partner",
+  "title": "산일전기 공급계약 체결 공시",
+  "org": "산일전기",
+  "tickers": [
+   "062040"
+  ],
+  "start": "2026-12-18",
+  "end": "2026-12-18",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261218800369.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800369",
+  "rcept": "20261218800369"
  },
  {
   "id": "us-gdp-2026-12-23",
@@ -10391,6 +10276,86 @@
   "chainStep": "기준일"
  },
  {
+  "id": "d20261216900393-기준일",
+  "cat": "disc",
+  "title": "리노공업 주주명부 기준일 기준일",
+  "org": "리노공업",
+  "tickers": [
+   "058470"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216900393.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900393",
+  "rcept": "20261216900393",
+  "chain": "d20261216900393",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216800512-기준일",
+  "cat": "disc",
+  "title": "산일전기 주주명부 기준일 기준일",
+  "org": "산일전기",
+  "tickers": [
+   "062040"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216800512.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800512",
+  "rcept": "20261216800512",
+  "chain": "d20261216800512",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216801835-기준일",
+  "cat": "disc",
+  "title": "삼성생명 주주명부 기준일 기준일",
+  "org": "삼성생명",
+  "tickers": [
+   "032830"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216801835.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801835",
+  "rcept": "20261216801835",
+  "chain": "d20261216801835",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216801653-기준일",
+  "cat": "disc",
+  "title": "삼성화재해상보험 주주명부 기준일 기준일",
+  "org": "삼성화재해상보험",
+  "tickers": [
+   "000810"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216801653.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801653",
+  "rcept": "20261216801653",
+  "chain": "d20261216801653",
+  "chainStep": "기준일"
+ },
+ {
   "id": "d20261124900639-기준일",
   "cat": "disc",
   "title": "슈프리마 주주명부 기준일 기준일",
@@ -10471,6 +10436,26 @@
   "chainStep": "기준일"
  },
  {
+  "id": "d20261216901022-기준일",
+  "cat": "disc",
+  "title": "파두 주주명부 기준일 기준일",
+  "org": "파두",
+  "tickers": [
+   "440110"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216901022.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901022",
+  "rcept": "20261216901022",
+  "chain": "d20261216901022",
+  "chainStep": "기준일"
+ },
+ {
   "id": "d20261207900506-기준일",
   "cat": "disc",
   "title": "파마리서치 주주명부 기준일 기준일",
@@ -10508,6 +10493,66 @@
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900640",
   "rcept": "20261210900640",
   "chain": "d20261210900640",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216801473-기준일",
+  "cat": "disc",
+  "title": "포스코인터내셔널 주주명부 기준일 기준일",
+  "org": "포스코인터내셔널",
+  "tickers": [
+   "047050"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216801473.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801473",
+  "rcept": "20261216801473",
+  "chain": "d20261216801473",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216900102-기준일",
+  "cat": "disc",
+  "title": "피에스케이 주주명부 기준일 기준일",
+  "org": "피에스케이",
+  "tickers": [
+   "319660"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216900102.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900102",
+  "rcept": "20261216900102",
+  "chain": "d20261216900102",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261216800390-기준일",
+  "cat": "disc",
+  "title": "하나금융지주 주주명부 기준일 기준일",
+  "org": "하나금융지주",
+  "tickers": [
+   "086790"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "주주명부폐쇄기간또는기준일설정 원문에서 추출. 접수 2026-12-16 · 접수번호 20261216800390.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800390",
+  "rcept": "20261216800390",
+  "chain": "d20261216800390",
   "chainStep": "기준일"
  },
  {
