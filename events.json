@@ -10103,6 +10103,24 @@
   "rcept": "20261228800686"
  },
  {
+  "id": "d20261229901003",
+  "cat": "partner",
+  "title": "피에스케이 공급계약 체결 공시",
+  "org": "피에스케이",
+  "tickers": [
+   "319660"
+  ],
+  "start": "2026-12-29",
+  "end": "2026-12-29",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261229901003.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901003",
+  "rcept": "20261229901003"
+ },
+ {
   "id": "krx-close-2026",
   "cat": "market",
   "title": "2026 증시 폐장일",
