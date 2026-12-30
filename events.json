@@ -252,24 +252,6 @@
   "chainStep": "기준일"
  },
  {
-  "id": "d20260702800227",
-  "cat": "conf",
-  "title": "HD현대일렉트릭 투자판단 주요경영사항 공시",
-  "org": "HD현대일렉트릭",
-  "tickers": [
-   "267260"
-  ],
-  "start": "2026-07-02",
-  "end": "2026-07-02",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "투자판단관련주요경영사항 · 접수번호 20260702800227.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702800227",
-  "rcept": "20260702800227"
- },
- {
   "id": "d20260703800022",
   "cat": "ir",
   "title": "셀트리온 잠정실적 공시",
@@ -322,26 +304,6 @@
   "note": "투자판단관련주요경영사항              (CTP51(키트루다 바이오시밀러) 미국 임상 3상 시험계획 변경신청) · 접수번호 20260706800535.",
   "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706800535",
   "rcept": "20260706800535"
- },
- {
-  "id": "d20260702800880-개최",
-  "cat": "ir",
-  "title": "하나금융지주 기업설명회(IR) 개최",
-  "org": "하나금융지주",
-  "tickers": [
-   "086790"
-  ],
-  "start": "2026-07-06",
-  "end": "2026-07-06",
-  "place": "싱가포르",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "기업설명회(IR)개최(안내공시) 원문에서 추출. 접수 2026-07-02 · 접수번호 20260702800880.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702800880",
-  "rcept": "20260702800880",
-  "chain": "d20260702800880",
-  "chainStep": "개최"
  },
  {
   "id": "d20260707000403",
@@ -10121,6 +10083,42 @@
   "rcept": "20261229901003"
  },
  {
+  "id": "d20261230801208",
+  "cat": "partner",
+  "title": "HD현대일렉트릭 공급계약 체결 공시",
+  "org": "HD현대일렉트릭",
+  "tickers": [
+   "267260"
+  ],
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261230801208.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801208",
+  "rcept": "20261230801208"
+ },
+ {
+  "id": "d20261230800395",
+  "cat": "partner",
+  "title": "LIG디펜스앤에어로스페이스 공급계약 체결 공시",
+  "org": "LIG디펜스앤에어로스페이스",
+  "tickers": [
+   "079550"
+  ],
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "단일판매ㆍ공급계약체결 · 접수번호 20261230800395.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800395",
+  "rcept": "20261230800395"
+ },
+ {
   "id": "krx-close-2026",
   "cat": "market",
   "title": "2026 증시 폐장일",
@@ -10134,6 +10132,46 @@
   "note": "12/31이 연말 휴장이라 12/30이 마지막 거래일이다. KRX 휴장일 표에서 확인.",
   "src": "https://open.krx.co.kr/",
   "static": true
+ },
+ {
+  "id": "d20261230801179-기준일",
+  "cat": "cap",
+  "title": "한국금융지주 배당 기준일 설정 기준일",
+  "org": "한국금융지주",
+  "tickers": [
+   "071050"
+  ],
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-12-30 · 접수번호 20261230801179.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801179",
+  "rcept": "20261230801179",
+  "chain": "d20261230801179",
+  "chainStep": "기준일"
+ },
+ {
+  "id": "d20261230801192-기준일",
+  "cat": "cap",
+  "title": "한국금융지주 현금배당 배당 기준일",
+  "org": "한국금융지주",
+  "tickers": [
+   "071050"
+  ],
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "현금ㆍ현물배당결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-12-30 · 접수번호 20261230801192.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801192",
+  "rcept": "20261230801192",
+  "chain": "d20261230801192",
+  "chainStep": "기준일"
  },
  {
   "id": "d20261209800674-기준일",
@@ -10514,6 +10552,26 @@
   "rcept": "20261211800504",
   "chain": "d20261211800504",
   "chainStep": "기준일"
+ },
+ {
+  "id": "d20261230801192-지급일",
+  "cat": "cap",
+  "title": "한국금융지주 현금배당 배당금 지급",
+  "org": "한국금융지주",
+  "tickers": [
+   "071050"
+  ],
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "place": "DART",
+  "verified": true,
+  "estimated": false,
+  "watch": true,
+  "note": "현금ㆍ현물배당결정(자회사의 주요경영사항) 원문에서 추출. 접수 2026-12-30 · 접수번호 20261230801192.",
+  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801192",
+  "rcept": "20261230801192",
+  "chain": "d20261230801192",
+  "chainStep": "지급일"
  },
  {
   "id": "d20261215801456-기준일",
