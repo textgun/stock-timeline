@@ -182,6 +182,9 @@ cp .env.example .env      # 그리고 DART_API_KEY= 뒤에 키를 붙여넣는�
 | ECB 통화정책회의 | ecb.europa.eu 이사회 일정표 | 2026·2027 확정. 비통화정책 회의는 넣지 않는다 |
 | IMF·세계은행 연차총회 | worldbank.org 연차총회 안내 | 2026 확정(방콕) · 2027 미공표 |
 | 미국 중간선거 | 11월 첫 월요일 다음 화요일 (법정) | 2026-11-03 확정 |
+| 미국 BEA (PCE·GDP) | bea.gov/news/schedule/next-year | 2027 확정. 다음 해분은 `schedule/full` 이 아니라 `next-year` 에 있다 |
+| TSMC 실적 | investor.tsmc.com 재무 일정표 | 2026년 4분기(2027-01-14)만. 분기마다 손으로 넣는다 |
+| 업종 전시회·학회 (방산·전력·반도체·뷰티·게임·바이오) | 각 행사 공식 페이지, 국내 행사는 coex.co.kr | 2027 확정. 항목별 `src` 참고 |
 | CES · MWC · 엔비디아 GTC | ces.tech · mwcbarcelona.com · nvidia.com/gtc | 2027 확정. 매년 손으로 다음 해분을 넣는다 |
 | 잭슨홀 심포지엄 | kansascityfed.org | **2027 미공표 → `estimated`** (아래 참고) |
 
