@@ -10611,6 +10611,26 @@
   "static": true
  },
  {
+  "id": "ces27",
+  "cat": "conf",
+  "title": "CES 2027",
+  "org": "미국 소비자기술협회 CTA",
+  "start": "2027-01-06",
+  "end": "2027-01-09",
+  "place": "Las Vegas, NV",
+  "tickers": [
+   "삼성전자",
+   "LG",
+   "SK하이닉스",
+   "SK텔레콤"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "연초 최대 IT·가전 전시회. 날짜는 공식 홈페이지 표기(January 6-9), 현지 기준. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.ces.tech/",
+  "static": true
+ },
+ {
   "id": "d20261224800222-개최",
   "cat": "ir",
   "title": "신한지주 기업설명회(IR) 개최",
@@ -10926,6 +10946,24 @@
   "static": true
  },
  {
+  "id": "mwc27",
+  "cat": "conf",
+  "title": "MWC 바르셀로나 2027",
+  "org": "GSMA",
+  "start": "2027-03-01",
+  "end": "2027-03-04",
+  "place": "Fira Gran Via, Barcelona",
+  "tickers": [
+   "SK텔레콤",
+   "삼성전자"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "세계 최대 이동통신 전시회. 날짜는 공식 홈페이지에 내장된 행사 정보(schema.org)에서 읽었다. 현지 기준. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.mwcbarcelona.com/",
+  "static": true
+ },
+ {
   "id": "msci-2027-02-eff",
   "cat": "market",
   "title": "MSCI 2월 정기변경 적용",
@@ -11031,6 +11069,24 @@
   "watch": false,
   "note": "닛케이225 선물·옵션 SQ 산출일. 3·6·9·12월 두 번째 금요일이다. 일본 휴장일 표가 이 프로젝트에 없어 공휴일과 겹치면 조정될 수 있으므로 예상으로 표시한다.",
   "src": "https://www.jpx.co.jp/"
+ },
+ {
+  "id": "gtc27",
+  "cat": "conf",
+  "title": "엔비디아 GTC 2027",
+  "org": "NVIDIA",
+  "start": "2027-03-15",
+  "end": "2027-03-18",
+  "place": "San Jose, CA",
+  "tickers": [
+   "SK하이닉스",
+   "삼성전자"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "엔비디아 AI 컨퍼런스. 기조연설은 3월 15일(현지). 사전 워크숍(3월 14일)은 기간에서 뺐다. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.nvidia.com/gtc/",
+  "static": true
  },
  {
   "id": "fomc-2027-03",

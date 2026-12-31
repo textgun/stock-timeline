@@ -139,6 +139,59 @@
   "note": "공식 공지 미확인. 예년 개최 시기를 적어둔 자리표시로, 공지 확인 후 verified 로 바꾼다."
  },
  {
+  "id": "ces27",
+  "cat": "conf",
+  "title": "CES 2027",
+  "org": "미국 소비자기술협회 CTA",
+  "start": "2027-01-06",
+  "end": "2027-01-09",
+  "place": "Las Vegas, NV",
+  "tickers": [
+   "삼성전자",
+   "LG",
+   "SK하이닉스",
+   "SK텔레콤"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "연초 최대 IT·가전 전시회. 날짜는 공식 홈페이지 표기(January 6-9), 현지 기준. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.ces.tech/"
+ },
+ {
+  "id": "mwc27",
+  "cat": "conf",
+  "title": "MWC 바르셀로나 2027",
+  "org": "GSMA",
+  "start": "2027-03-01",
+  "end": "2027-03-04",
+  "place": "Fira Gran Via, Barcelona",
+  "tickers": [
+   "SK텔레콤",
+   "삼성전자"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "세계 최대 이동통신 전시회. 날짜는 공식 홈페이지에 내장된 행사 정보(schema.org)에서 읽었다. 현지 기준. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.mwcbarcelona.com/"
+ },
+ {
+  "id": "gtc27",
+  "cat": "conf",
+  "title": "엔비디아 GTC 2027",
+  "org": "NVIDIA",
+  "start": "2027-03-15",
+  "end": "2027-03-18",
+  "place": "San Jose, CA",
+  "tickers": [
+   "SK하이닉스",
+   "삼성전자"
+  ],
+  "verified": true,
+  "watch": false,
+  "note": "엔비디아 AI 컨퍼런스. 기조연설은 3월 15일(현지). 사전 워크숍(3월 14일)은 기간에서 뺐다. 관련 종목은 업종으로 연결한 것이며 참가 여부는 확인하지 않았다. 일정 확인일 2026-12-31.",
+  "src": "https://www.nvidia.com/gtc/"
+ },
+ {
   "id": "fomc-2026-01",
   "cat": "macro",
   "title": "FOMC 정례회의",

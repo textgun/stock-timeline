@@ -182,6 +182,7 @@ cp .env.example .env      # 그리고 DART_API_KEY= 뒤에 키를 붙여넣는�
 | ECB 통화정책회의 | ecb.europa.eu 이사회 일정표 | 2026·2027 확정. 비통화정책 회의는 넣지 않는다 |
 | IMF·세계은행 연차총회 | worldbank.org 연차총회 안내 | 2026 확정(방콕) · 2027 미공표 |
 | 미국 중간선거 | 11월 첫 월요일 다음 화요일 (법정) | 2026-11-03 확정 |
+| CES · MWC · 엔비디아 GTC | ces.tech · mwcbarcelona.com · nvidia.com/gtc | 2027 확정. 매년 손으로 다음 해분을 넣는다 |
 | 잭슨홀 심포지엄 | kansascityfed.org | **2027 미공표 → `estimated`** (아래 참고) |
 
 **잭슨홀은 규칙이 없다.** 매년 8월 하순 목~토지만 몇째 주인지 고정되어 있지 않다
