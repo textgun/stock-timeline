@@ -252,24 +252,6 @@
   "chainStep": "기준일"
  },
  {
-  "id": "d20260703800022",
-  "cat": "ir",
-  "title": "셀트리온 잠정실적 공시",
-  "org": "셀트리온",
-  "tickers": [
-   "068270"
-  ],
-  "start": "2026-07-03",
-  "end": "2026-07-03",
-  "place": "DART",
-  "verified": true,
-  "estimated": false,
-  "watch": true,
-  "note": "연결재무제표기준영업(잠정)실적(공정공시) · 접수번호 20260703800022.",
-  "src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260703800022",
-  "rcept": "20260703800022"
- },
- {
   "id": "d20260706000444",
   "cat": "cap",
   "title": "SK하이닉스 증권신고서(지분증권) 공시",
